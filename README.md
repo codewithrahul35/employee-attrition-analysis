@@ -60,14 +60,6 @@ These come from the run on the included dataset (1,470 employees after cleaning)
 ![Monthly income by outcome](charts/income_by_status.png)
 ![Correlation heatmap](charts/correlation_heatmap.png)
 
-## Limitations
 
-- **Synthetic data:** `generate_data.py` creates the dataset, with relationships built in on purpose so the analysis has patterns to find. The findings describe that dataset, not real employees. Replace `data/employees.csv` with a real public HR dataset (such as the IBM HR Analytics Employee Attrition data on Kaggle) and re-run before quoting any numbers.
-- **Small groups:** some subgroups are small. For example, the income band of 10,000 and above has only 10 employees, and Sales Managers who work overtime have 24. Treat those rates as noisy.
-- **Correlation is not causation:** the analysis shows association. It cannot say whether overtime causes people to leave.
 
-## Next steps
 
-- Run the same analysis on a real dataset and update the findings.
-- Build a Power BI dashboard on the same data.
-- Add a short written report with recommendations for HR.
